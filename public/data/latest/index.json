@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T07:25:37.522Z",
+  "generatedAt": "2026-12-06T20:27:12.725Z",
   "timeZone": "Asia/Tokyo",
-  "hourPath": "2026/12/06/16",
+  "hourPath": "2026/12/07/05",
   "sources": {
     "gpActive": "https://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=json",
     "gpActiveTle": "https://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=tle",
