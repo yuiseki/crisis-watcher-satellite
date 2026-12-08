@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T01:57:24.096Z",
+  "generatedAt": "2026-12-08T18:12:50.507Z",
   "timeZone": "Asia/Tokyo",
-  "hourPath": "2026/12/08/10",
+  "hourPath": "2026/12/09/03",
   "sources": {
     "gpActive": "https://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=json",
     "gpActiveTle": "https://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=tle",
@@ -9,8 +9,8 @@
     "supgpSpacex": "https://celestrak.org/NORAD/supplemental/sup-gp.php?SOURCE=SpaceX-E&FORMAT=json"
   },
   "counts": {
-    "gpActive": 16923,
-    "gpActiveTleLines": 47373,
+    "gpActive": 16922,
+    "gpActiveTleLines": 47370,
     "satcatOnOrbitPayloads": 0,
     "supgpSpacex": 0
   },
